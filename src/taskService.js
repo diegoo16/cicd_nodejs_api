@@ -24,4 +24,4 @@ function createService(repository) {
     },
   };
 }
-module.exports = { validateTitle, createService };
+module.exports ={ validateTitle, createService };
